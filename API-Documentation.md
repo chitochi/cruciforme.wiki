@@ -2,13 +2,11 @@
 
 ## Sign up
 
-> Sign up
+This endpoint allows you to create a new account. The account will be created, and you will directly receive access token and refresh token.
 
 ```shell
 http POST crucifor.me/auth/sign-up email=your@email.com password=SecurePassword
 ```
-
-> Response
 
 ```json
 
@@ -17,8 +15,6 @@ http POST crucifor.me/auth/sign-up email=your@email.com password=SecurePassword
     "refreshToken": "..."
 }
 ```
-
-This endpoint allows you to create a new account. The account will be created, and you will directly receive access token and refresh token.
 
 ### Request
 
@@ -44,13 +40,11 @@ The server will respond with an access token and a refresh token.
 
 ## Sign in
 
-> Sign in
+This endpoint allows you to retrieve an access token and a refresh token.
 
 ```shell
 http POST crucifor.me/auth/sign-in email=your@email.com password=SecurePassword
 ```
-
-> Response
 
 ```json
 {
@@ -58,8 +52,6 @@ http POST crucifor.me/auth/sign-in email=your@email.com password=SecurePassword
     "refreshToken": "..."
 }
 ```
-
-This endpoint allows you to retrieve an access token and a refresh token.
 
 ### Request
 
@@ -85,13 +77,11 @@ The server will respond with an access token and a refresh token.
 
 ## Refresh an acess token
 
-> Refresh an access token
+To get a new access token, you must send a refresh token to the server. You will receive a new access token and a new refresh token in response.
 
 ```shell
 http POST crucifor.me/auth/refresh refreshToken=theRefreshToken
 ```
-
-> Response
 
 ```json
 {
@@ -99,8 +89,6 @@ http POST crucifor.me/auth/refresh refreshToken=theRefreshToken
     "refreshToken": "..."
 }
 ```
-
-To get a new access token, you must send a refresh token to the server. You will receive a new access token and a new refresh token in response.
 
 ### Request
 

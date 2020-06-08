@@ -1,3 +1,9 @@
+# Table of contents
+
+- [Authentication](#Authentication)
+- [Forms](#Forms)
+- [Errors](#Errors)
+
 # Authentication
 
 ## Sign up
@@ -110,3 +116,8 @@ The server will respond with an access token and a refresh token.
 | ----- | ----------- | ------ |
 | accessToken | The access token | Text |
 | refreshToken | The refresh token | Text |
+
+# Forms
+
+# Errors
+

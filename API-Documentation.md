@@ -121,3 +121,10 @@ The server will respond with an access token and a refresh token.
 
 # Errors
 
+| Error Code | Description |
+| ---------- | ----------- |
+| auth-bad-credentials | The password does not match the account associated with the email address, or no account is associated with the email address. |
+| auth-access-token-expired | The access token has expired. You must either sign in again or use the refresh token to get a new one. |
+| auth-refresh-token-expired | The refresh token has expired. You must sign in again. |
+| auth-unauthorized | You do not have access to this resource. That could mean your access token is invalid. |
+| internal | An internal error has occurred. You can try again. |

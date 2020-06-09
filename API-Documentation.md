@@ -133,5 +133,5 @@ The server will respond with an access token and a refresh token.
 | auth-access-token-expired | The access token has expired. You must either sign in again or use the refresh token to get a new one. |
 | auth-refresh-token-expired | The refresh token has expired. You must sign in again. |
 | auth-unauthorized | You do not have access to this resource. That could mean your access token is invalid. |
-| bad-request | The content of the request is not correct. |
+| invalid-payload | The payload of the request is invalid. |
 | internal | An internal error has occurred. You can try again. |

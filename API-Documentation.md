@@ -10,6 +10,8 @@
 
 This endpoint allows you to create a new account. The account will be created, and you will directly receive access token and refresh token.
 
+### Example
+
 ```shell
 http POST crucifor.me/auth/sign-up email=your@email.com password=SecurePassword
 ```
@@ -48,6 +50,8 @@ The server will respond with an access token and a refresh token.
 
 This endpoint allows you to retrieve an access token and a refresh token.
 
+### Example
+
 ```shell
 http POST crucifor.me/auth/sign-in email=your@email.com password=SecurePassword
 ```
@@ -84,6 +88,8 @@ The server will respond with an access token and a refresh token.
 ## Refresh an acess token
 
 To get a new access token, you must send a refresh token to the server. You will receive a new access token and a new refresh token in response.
+
+### Example
 
 ```shell
 http POST crucifor.me/auth/refresh refreshToken=theRefreshToken
